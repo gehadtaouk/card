@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gehad Taouk | Corben Constructions</title>
+<meta name="description" content="Founder &amp; Managing Director, Corben Constructions">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Link preview (WhatsApp, SMS, email, iMessage) -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Corben Constructions">
+<meta property="og:title" content="Gehad Taouk | Corben Constructions">
+<meta property="og:description" content="Founder &amp; Managing Director">
+<meta property="og:url" content="https://gehadtaouk.github.io/card/">
+<meta property="og:image" content="https://gehadtaouk.github.io/card/Gehad_Taouk_Corben_Card.png">
+<meta property="og:image:secure_url" content="https://gehadtaouk.github.io/card/Gehad_Taouk_Corben_Card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="2100">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Gehad Taouk, Founder &amp; Managing Director, Corben Constructions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gehad Taouk | Corben Constructions">
+<meta name="twitter:description" content="Founder &amp; Managing Director">
+<meta name="twitter:image" content="https://gehadtaouk.github.io/card/Gehad_Taouk_Corben_Card.png">
+<link rel="canonical" href="https://gehadtaouk.github.io/card/">
+<link rel="icon" type="image/png" href="assets/logo_trim.png">
+<link rel="apple-touch-icon" href="assets/logo_trim.png">
+
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #ffffff;
+    font-family: Tahoma, "Noto Sans", Arial, Helvetica, sans-serif;
+    color: #252424;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  .page {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #ffffff;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Header: name + title (left), social icons (top right) */
+  .head { position: relative; padding: 24px 18px 18px; }
+  .name  { font-size: 30px; line-height: 36px; font-weight: 700; color: #000; letter-spacing: 0.2px; }
+  .title { font-size: 16px; line-height: 22px; color: #252424; margin-top: 3px; white-space: nowrap; }
+  .socials { position: absolute; right: 14px; top: 22px; display: flex; align-items: center; gap: 6px; }
+  .socials a { display: block; padding: 4px; }
+  .socials img { display: block; width: 30px; height: 30px; }
+
+  /* Gold rules, same colour as the signature (rgb 214,205,181) */
+  .rule { height: 2px; background: rgb(214,205,181); margin: 0 18px; }
+
+  /* Middle band: logo left, contact rows right (as in the signature and card) */
+  .mid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+  }
+  .logo { text-align: center; padding: 26px 18px 16px; }
+  .logo img { display: inline-block; width: 60%; max-width: 250px; height: auto; }
+  .contacts-wrap { padding: 0 14px 8px; display: flex; justify-content: center; }
+
+  /* Contact rows with the signature icons */
+  .contacts { border-collapse: collapse; margin: 0; }
+  .addr-br { display: none; }
+  .contacts td { padding: 0; vertical-align: middle; }
+  .contacts td.ico { width: 24px; padding: 8px 12px 8px 0; }
+  .contacts td.ico img { display: block; width: 24px; height: 24px; }
+  .contacts td.txt { font-size: clamp(14px, 3.85vw, 16px); line-height: 22px; color: #252424; padding: 8px 0; }
+  .contacts td.txt a { display: inline-block; }
+  .contacts td.web, .contacts td.web a { font-weight: 700; color: rgb(162,28,32); }
+
+  /* Tap buttons */
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 22px 18px 24px;
+  }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 56px;
+    padding: 12px 10px;
+    border: 1.5px solid #1d1d1d;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1d1d1d;
+    background: #ffffff;
+    text-align: center;
+    -webkit-tap-highlight-color: rgba(214,205,181,0.6);
+  }
+  .btn:active { background: rgb(240,236,226); }
+  .btn.primary { grid-column: 1 / -1; background: #1d1d1d; color: #ffffff; }
+  .btn.primary:active { background: #000000; }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn span { white-space: nowrap; }
+
+  /* iCIRT "Building beyond tomorrow" banner, full width along the bottom */
+  .banner { margin-top: auto; border-top: 2px solid rgb(214,205,181); }
+  .banner img { display: block; width: 100%; height: auto; }
+
+  @media (min-width: 520px) {
+    body { background: #eceae6; padding: 28px 0; }
+    .page { min-height: calc(100vh - 56px); min-height: calc(100svh - 56px); border-radius: 6px; overflow: hidden;
+            box-shadow: 0 0 28px rgba(0,0,0,0.10); }
+  }
+  /* Spread spare vertical space between the sections on tall screens */
+  .mid, .actions { flex-grow: 1; }
+  .actions { align-content: center; }
+
+  @media (max-width: 374px) {
+    .contacts-wrap { padding-left: 10px; padding-right: 10px; }
+    .contacts td.ico { padding-right: 10px; }
+  }
+  @media (max-width: 339px) {
+    .addr-br { display: inline; }
+    .name { font-size: 25px; line-height: 31px; }
+    .title { font-size: 14px; }
+    .socials img { width: 24px; height: 24px; }
+    .socials { top: 20px; right: 10px; gap: 2px; }
+    .contacts td.txt { font-size: 13.5px; }
+    .btn { font-size: 15px; gap: 7px; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="name">Gehad Taouk</div>
+    <div class="title">Founder &amp; Managing Director</div>
+    <div class="socials">
+      <a href="https://www.instagram.com/corbengroup/?hl=en" aria-label="Instagram"><img src="assets/instagram.png" alt="Instagram"></a>
+      <a href="https://www.facebook.com/profile.php?id=61596463478051" aria-label="Facebook"><img src="assets/facebook.png" alt="Facebook"></a>
+      <a href="https://www.linkedin.com/company/111495905/" aria-label="LinkedIn"><img src="assets/linkedin.png" alt="LinkedIn"></a>
+    </div>
+  </header>
+
+  <div class="rule"></div>
+
+  <div class="mid">
+    <div class="logo">
+      <a href="https://corbengroup.com.au/"><img src="assets/logo_trim.png" alt="Corben"></a>
+    </div>
+
+    <div class="contacts-wrap">
+      <table class="contacts" cellpadding="0" cellspacing="0">
+        <tr>
+          <td class="ico"><img src="assets/email.png" alt=""></td>
+          <td class="txt"><a href="mailto:gehad.taouk@corbengroup.com.au">gehad.taouk@corbengroup.com.au</a></td>
+        </tr>
+        <tr>
+          <td class="ico"><img src="assets/phone.png" alt=""></td>
+          <td class="txt"><a href="tel:+61283237663">Office: 02 8323 7663</a></td>
+        </tr>
+        <tr>
+          <td class="ico"><img src="assets/phone.png" alt=""></td>
+          <td class="txt"><a href="tel:+61283237660">Direct: 02 8323 7660</a></td>
+        </tr>
+        <tr>
+          <td class="ico"><img src="assets/mobile.png" alt=""></td>
+          <td class="txt"><a href="tel:+61404205764">Mobile: 0404 205 764</a></td>
+        </tr>
+        <tr>
+          <td class="ico"><img src="assets/location.png" alt=""></td>
+          <td class="txt"><a href="https://www.google.com/maps/search/?api=1&amp;query=G.04%2F1F+Homebush+Bay+Dr%2C+Rhodes+NSW+2138">G.04/1F Homebush Bay Dr,<br class="addr-br"> Rhodes NSW 2138</a></td>
+        </tr>
+        <tr>
+          <td class="ico"><img src="assets/website.png" alt=""></td>
+          <td class="txt web"><a href="https://corbengroup.com.au/">corbengroup.com.au</a></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <nav class="actions" aria-label="Contact actions">
+    <a class="btn primary" href="Gehad_Taouk.vcf" download="Gehad_Taouk.vcf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+      <span>Save contact</span>
+    </a>
+    <a class="btn" href="tel:+61404205764">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18.5" x2="13" y2="18.5"/></svg>
+      <span>Call mobile</span>
+    </a>
+    <a class="btn" href="mailto:gehad.taouk@corbengroup.com.au">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><polyline points="3,6 12,13 21,6"/></svg>
+      <span>Email</span>
+    </a>
+    <a class="btn" href="https://corbengroup.com.au/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><line x1="2.5" y1="12" x2="21.5" y2="12"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19a14.5 14.5 0 0 1 0-19z"/></svg>
+      <span>Website</span>
+    </a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=G.04%2F1F+Homebush+Bay+Dr%2C+Rhodes+NSW+2138">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.3-7-11.5a7 7 0 0 1 14 0c0 5.2-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <span>Directions</span>
+    </a>
+  </nav>
+
+  <div class="banner">
+    <img src="assets/cta.png" alt="iCIRT 5 star digital - Building beyond tomorrow - ISO 45001, ISO 14001, ISO 9001">
+  </div>
+</main>
+</body>
+</html>
